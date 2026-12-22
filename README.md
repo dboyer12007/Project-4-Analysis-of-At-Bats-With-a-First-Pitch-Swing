@@ -6,7 +6,7 @@ This project aimed to predict hit success using ball-in-play metrics such as:
 - Launch angle
 - Hit location
 
-Initial models using post-contact features performed well, achieving 75-85% accuracy in predicting whether a first-pitch swing would result in a hit. However, we shifted our focus to pre-swing characteristics to better understand decision-making before contact occurs.
+Initial models using post-contact features performed well, achieving 75-85% accuracy in predicting whether a first-pitch swing would result in a hit. However, I shifted my focus to pre-swing characteristics to better understand decision-making before contact occurs.
 
 Key factors:
 - Pitch type
